@@ -1,0 +1,200 @@
+@import 'tailwindcss';
+@import '@fontsource/zilla-slab/latin-700.css';
+@import '@fontsource/rubik/latin-400.css';
+@import '@fontsource/rubik/latin-500.css';
+@import '@fontsource/sometype-mono/latin-500.css';
+
+/* Tokens da direção C — Baia na Placa (07 Design System, 2026-11-09). */
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-sm: 30rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 90rem;
+
+  --color-*: initial;
+  /* A placa verde é o fundo; o cartucho violeta é o produto; o latão liga as partes. */
+  --color-bg: #144904;
+  --color-bg-deep: #0b2b02;
+  --color-surface: #ffffff;
+  --color-surface-soft: #e8f0e4;
+  --color-surface-ink: #14161f;
+  --color-cartridge: #906ce5;
+  --color-cartridge-rib: #7a55d1;
+  --color-trace: #ac8e39;
+  --color-ink: #14161f;
+  --color-text-on-bg: #ffffff;
+  --color-text-soft: #4a4e5a;
+  --color-text-soft-on-bg: #d2decb;
+  --color-brass-text: #ac8e39;
+  --color-brass-text-on-bg: #d9be6a;
+  --color-primary: #ffffff;
+  --color-primary-hover: #906ce5;
+  --color-primary-pressed: #ac8e39;
+  --color-on-primary: #14161f;
+  --color-secondary: #14161f;
+  --color-secondary-hover: #144904;
+  --color-on-secondary: #ffffff;
+  --color-focus: #ffffff;
+  --color-focus-on-light: #5b33c7;
+  --color-error: #b3261e;
+  --color-error-on-bg: #ffb4a8;
+  --color-success: #1e7a2e;
+  --color-success-on-bg: #b9f0a0;
+  --color-disabled: #c9ccd2;
+  --color-disabled-text: #4a4e5a;
+  --color-led-off: #0b2b02;
+  --color-led-on: #ffffff;
+  --color-line: #d5d9de;
+  --color-line-on-bg: #d2decb;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --font-slab: 'Zilla Slab', Georgia, serif;
+  --font-sans: 'Rubik', system-ui, sans-serif;
+  --font-mono: 'Sometype Mono', ui-monospace, monospace;
+
+  /* Escalam do frame 390 até o 1440 (valores do 07 no desktop e no mobile). */
+  --text-hero: clamp(3.5rem, 1.786rem + 7.03vw, 8.25rem);
+  --text-hero--line-height: 1;
+  --text-h2: clamp(2.5rem, 1.964rem + 2.2vw, 4rem);
+  --text-h2--line-height: 1.07;
+  --text-h3: clamp(1.625rem, 1.48rem + 0.6vw, 2rem);
+  --text-h3--line-height: 1.17;
+  --text-logo: clamp(1.5rem, 1.36rem + 0.57vw, 1.875rem);
+  --text-logo--line-height: 1;
+  --text-cart-l: clamp(1.75rem, 1.5rem + 1vw, 2.5rem);
+  --text-cart-l--line-height: 1.05;
+  --text-cart-m: 1.75rem;
+  --text-cart-m--line-height: 1.07;
+  --text-bay: 1rem;
+  --text-bay--line-height: 1.25;
+  --text-mono: 0.875rem;
+  --text-mono--line-height: 1.2;
+  --text-note: clamp(0.875rem, 0.82rem + 0.23vw, 1.0625rem);
+  --text-note--line-height: 1.4;
+  --text-body-l: clamp(1.125rem, 1.08rem + 0.19vw, 1.25rem);
+  --text-body-l--line-height: 1.5;
+  --text-body-m: 1.0625rem;
+  --text-body-m--line-height: 1.5;
+  --text-body-s: 0.9375rem;
+  --text-body-s--line-height: 1.45;
+  --text-label: 0.9375rem;
+  --text-label--line-height: 1.3;
+  --text-nav: 1.0625rem;
+  --text-nav--line-height: 1.3;
+  --text-button: 1.125rem;
+  --text-button--line-height: 1.3;
+  --text-button-s: 1rem;
+  --text-button-s--line-height: 1.3;
+  --text-price-l: clamp(2.75rem, 2.32rem + 1.76vw, 3.5rem);
+  --text-price-l--line-height: 1;
+  --text-price-s: 2rem;
+  --text-price-s--line-height: 1;
+
+  --radius-*: initial;
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-cartridge: 18px;
+  --radius-full: 999px;
+
+  /* Só a sombra dura do cartucho e da baia: 10 px para baixo, sem desfoque (07). */
+  --shadow-*: initial;
+  --shadow-hard: 0 10px 0 0 var(--color-bg-deep);
+  --shadow-hard-ink: 0 10px 0 0 rgb(20 22 31 / 0.35);
+
+  --motion-duration-fast: 120ms;
+  --motion-duration-eject: 240ms;
+  --motion-duration-section: 400ms;
+  --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --motion-ease-out: cubic-bezier(0, 0, 0.2, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-bg font-sans text-body-m text-text-on-bg antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-cartridge);
+    color: var(--color-ink);
+  }
+  /* 07: anel de 3 px a 6 px do elemento. Branco sobre a placa; violeta-escuro sobre fundos claros (.on-light). */
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 6px;
+  }
+  .on-light :focus-visible,
+  .on-light:focus-visible {
+    outline-color: var(--color-focus-on-light);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Títulos: Zilla Slab Bold. */
+@utility slab {
+  font-family: var(--font-slab);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Rótulos de baia e notas da placa: Sometype Mono Medium, caixa alta e espaçada. */
+@utility mono {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: var(--text-mono);
+  line-height: var(--text-mono--line-height);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Nota da placa (frase em mono, sem caixa alta). */
+@utility note {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: var(--text-note);
+  line-height: var(--text-note--line-height);
+  letter-spacing: 0.02em;
+}
+
+/* Nervuras do cartucho: três riscos horizontais. */
+@utility ribs {
+  background-image: repeating-linear-gradient(to bottom, var(--color-cartridge-rib) 0 2px, transparent 2px 6px);
+}
+
+/* Contatos de latão na base do cartucho. */
+@utility contacts {
+  background-image: repeating-linear-gradient(
+    to right,
+    var(--color-trace) 0 var(--pin, 10px),
+    transparent var(--pin, 10px) calc(var(--pin, 10px) * 1.9)
+  );
+}
+
+/* Rolagem horizontal sem barra (fileiras de baias no mobile). */
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 1ms !important;
+    transition-delay: 0ms !important;
+    animation: none !important;
+  }
+}

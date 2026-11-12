@@ -1,0 +1,319 @@
+{
+  "pricePerTitle": 9,
+  "packSize": 5,
+  "packPrice": 29,
+  "pages": 48,
+  "checklistPage": 46,
+  "areas": [
+    {
+      "slug": "getting-started",
+      "name": "Getting started",
+      "blurb": "The phone in your hand, the Wi-Fi in your house and the inbox you open every morning."
+    },
+    {
+      "slug": "safety",
+      "name": "Safety",
+      "blurb": "Passwords, scams and updates: the three habits that keep most trouble out."
+    },
+    {
+      "slug": "cloud",
+      "name": "Cloud",
+      "blurb": "Where your photos and files live, how to keep them and how to make room."
+    },
+    {
+      "slug": "money-online",
+      "name": "Money online",
+      "blurb": "Paying, cancelling and banking from a screen, with the safety settings switched on."
+    }
+  ],
+  "titles": [
+    {
+      "slug": "your-phone-explained",
+      "bay": 1,
+      "area": "getting-started",
+      "title": "Your Phone, Explained",
+      "short": "Phone",
+      "summary": "What every button, setting and little icon on your phone actually does, and the ten settings worth changing on day one.",
+      "chapters": [
+        ["The buttons and the screen", 4],
+        ["Home screen, apps and folders", 10],
+        ["Notifications that stay quiet", 18],
+        ["Calls, contacts and voicemail", 26],
+        ["The camera, without the fuss", 34],
+        ["Ten settings worth changing", 42]
+      ],
+      "sample": {
+        "chapter": 1,
+        "heading": "The buttons and the screen",
+        "body": [
+          "Your phone has very few buttons, and each one does one or two things. The side button wakes the screen and puts it to sleep. The volume buttons change the sound, and two of them pressed together take a picture of the screen.",
+          "Everything else happens on the glass. A tap opens, a swipe moves, and a long press shows more choices. If you are ever lost, swipe up from the bottom edge: it always takes you home."
+        ]
+      }
+    },
+    {
+      "slug": "wi-fi-without-the-mystery",
+      "bay": 2,
+      "area": "getting-started",
+      "title": "Wi-Fi Without the Mystery",
+      "short": "Wi-Fi",
+      "summary": "How your home Wi-Fi works, why it drops in the bedroom and how to fix it without calling anyone.",
+      "chapters": [
+        ["What the router actually does", 4],
+        ["Joining a network, step by step", 10],
+        ["Why the signal fades", 18],
+        ["A password for your Wi-Fi", 26],
+        ["When it stops working: a checklist", 34],
+        ["Wi-Fi away from home", 42]
+      ],
+      "sample": {
+        "chapter": 1,
+        "heading": "What the router actually does",
+        "body": [
+          "The router is the small box with lights, usually near where the internet cable comes into the house. It does one job: it takes the internet from that cable and shares it through the air with your phone, laptop and TV.",
+          "When people say the Wi-Fi is down, the router is the first place to look. Unplug it, count to thirty, plug it back in and wait two minutes. That fixes more problems than any setting."
+        ]
+      }
+    },
+    {
+      "slug": "email-that-behaves",
+      "bay": 3,
+      "area": "getting-started",
+      "title": "Email That Behaves",
+      "short": "Email",
+      "summary": "Set up email on any device, keep the inbox under control and stop losing the messages that matter.",
+      "chapters": [
+        ["Your address and your app", 4],
+        ["Reading, replying, forwarding", 10],
+        ["Attachments and photos", 18],
+        ["Folders, search and archive", 26],
+        ["Spam and unsubscribing", 34],
+        ["A ten-minute inbox routine", 42]
+      ],
+      "sample": {
+        "chapter": 1,
+        "heading": "Your address and your app",
+        "body": [
+          "Your email address is like a postal address: it belongs to you, wherever you read it. The app is only the mailbox you open. You can read the same address on your phone, your tablet and a computer, and every message shows up in all three.",
+          "So if a new phone asks you to 'add an account', it is not making a new address. It is only asking which mailbox to open."
+        ]
+      }
+    },
+    {
+      "slug": "passwords-that-stick",
+      "bay": 4,
+      "area": "safety",
+      "title": "Passwords That Stick",
+      "short": "Passwords",
+      "summary": "Make passwords you can remember, let a password manager carry the rest and turn on two-step login.",
+      "chapters": [
+        ["What makes a password strong", 4],
+        ["One password per account", 10],
+        ["Turn on two-step login", 18],
+        ["Password managers, plainly", 26],
+        ["When a site gets hacked", 34],
+        ["Your password spring clean", 42]
+      ],
+      "sample": {
+        "chapter": 1,
+        "heading": "What makes a password strong",
+        "body": [
+          "A strong password is mostly a long one. Four ordinary words strung together, like 'kettle river orange piano', are harder to guess than a short jumble of symbols, and much easier to remember.",
+          "What makes a password weak is using it twice. If one site leaks it, every account with the same password is open. Chapter 2 shows how to keep them all different without a notebook."
+        ]
+      }
+    },
+    {
+      "slug": "spot-the-scam",
+      "bay": 5,
+      "area": "safety",
+      "title": "Spot the Scam",
+      "short": "Scams",
+      "summary": "Recognise the texts, calls, links and shops that are after your money, and know exactly what to do if you already clicked.",
+      "chapters": [
+        ["What a scam looks like", 4],
+        ["Texts and calls that rush you", 10],
+        ["Links: check before you tap", 18],
+        ["Fake shops and payment traps", 26],
+        ["If you already clicked", 34],
+        ["Your five-minute safety routine", 42]
+      ],
+      "sample": {
+        "chapter": 2,
+        "heading": "Texts and calls that rush you",
+        "body": [
+          "Scammers want you to act before you think. A message says your card is blocked, a parcel is stuck, or someone you love needs money today.",
+          "The rush is the clue. Put the phone down. Then call the company with the number printed on your card or on its official website, never the number in the message."
+        ]
+      }
+    },
+    {
+      "slug": "why-updates-matter",
+      "bay": 6,
+      "area": "safety",
+      "title": "Why Updates Matter",
+      "short": "Updates",
+      "summary": "What updates fix, when to install them and how to update a phone, computer and router without losing anything.",
+      "chapters": [
+        ["What an update really is", 4],
+        ["Phones: the update screen", 10],
+        ["Computers: Windows and Mac", 18],
+        ["Apps and the app store", 26],
+        ["The router nobody updates", 34],
+        ["Making it automatic", 42]
+      ],
+      "sample": {
+        "chapter": 1,
+        "heading": "What an update really is",
+        "body": [
+          "An update is a repair sent by the company that made your device. Most of them close a door that someone found a way to open. A few add features, but the doors are the reason to install them.",
+          "Updating does not delete your photos, messages or apps. It does need power and a little time, so the best moment is tonight, plugged in, before bed."
+        ]
+      }
+    },
+    {
+      "slug": "the-cloud-in-plain-english",
+      "bay": 7,
+      "area": "cloud",
+      "title": "The Cloud in Plain English",
+      "short": "Cloud",
+      "summary": "Where your photos and files go when they 'go to the cloud', what it costs and how to stay in charge of it.",
+      "chapters": [
+        ["What the cloud is (and is not)", 4],
+        ["iCloud, Google and OneDrive", 10],
+        ["What gets synced, and when", 18],
+        ["Storage plans and prices", 26],
+        ["Sharing a file or an album", 34],
+        ["Privacy settings that matter", 42]
+      ],
+      "sample": {
+        "chapter": 1,
+        "heading": "What the cloud is (and is not)",
+        "body": [
+          "The cloud is someone else's computer, in a large building, that keeps a copy of your things. When your phone says a photo is 'in the cloud', it means a copy lives there as well as on the phone.",
+          "That copy is why you can open the same photo on a new phone. It is also why deleting it in one place can delete it everywhere. Chapter 3 shows which is which."
+        ]
+      }
+    },
+    {
+      "slug": "back-up-your-photos",
+      "bay": 8,
+      "area": "cloud",
+      "title": "Back Up Your Photos",
+      "short": "Photos",
+      "summary": "Make sure the photos you care about survive a lost or broken phone, with one backup you set up once.",
+      "chapters": [
+        ["Why phones lose photos", 4],
+        ["The one-copy-elsewhere rule", 10],
+        ["Turning on photo backup", 18],
+        ["Checking that it worked", 26],
+        ["Old photos on old phones", 34],
+        ["Getting photos back", 42]
+      ],
+      "sample": {
+        "chapter": 1,
+        "heading": "Why phones lose photos",
+        "body": [
+          "Phones get dropped, soaked, stolen and replaced. When that happens, any photo that only lived on the phone goes with it. It is the most common tech heartbreak there is, and the easiest to prevent.",
+          "The fix is one setting, switched on once. After that, every new photo makes its own copy somewhere safe while the phone charges at night."
+        ]
+      }
+    },
+    {
+      "slug": "free-up-your-storage",
+      "bay": 9,
+      "area": "cloud",
+      "title": "Free Up Your Storage",
+      "short": "Storage",
+      "summary": "Clear the 'storage full' warning for good: see what is taking space and what is safe to delete.",
+      "chapters": [
+        ["Reading the storage screen", 4],
+        ["Photos and videos", 10],
+        ["Apps you forgot", 18],
+        ["Messages and attachments", 26],
+        ["Downloads and duplicates", 34],
+        ["Keeping it clear", 42]
+      ],
+      "sample": {
+        "chapter": 1,
+        "heading": "Reading the storage screen",
+        "body": [
+          "Your phone keeps a list of what is using its space, sorted from biggest to smallest. Open Settings, search for 'storage', and you will see a coloured bar and a list of apps underneath.",
+          "Look at the top three. They are almost always photos, messages and one app you forgot you had. That is where the next chapters start."
+        ]
+      }
+    },
+    {
+      "slug": "pay-online-safely",
+      "bay": 10,
+      "area": "money-online",
+      "title": "Pay Online Safely",
+      "short": "Paying",
+      "summary": "Pay in shops, apps and websites with confidence: cards, phone wallets, and the signs of a page you should leave.",
+      "chapters": [
+        ["Cards, wallets and transfers", 4],
+        ["Is this shop real?", 10],
+        ["The checkout page, step by step", 18],
+        ["Phone wallets explained", 26],
+        ["Receipts and statements", 34],
+        ["When a payment goes wrong", 42]
+      ],
+      "sample": {
+        "chapter": 1,
+        "heading": "Cards, wallets and transfers",
+        "body": [
+          "There are three common ways to pay online. A card is the most protected: if something goes wrong, your bank can usually get the money back. A phone wallet is a card in disguise, with an extra lock.",
+          "A bank transfer is different. Once it is sent, it is very hard to undo. That is why scammers ask for transfers, and why this book keeps them for people you know."
+        ]
+      }
+    },
+    {
+      "slug": "cancel-what-you-forgot",
+      "bay": 11,
+      "area": "money-online",
+      "title": "Cancel What You Forgot",
+      "short": "Subscriptions",
+      "summary": "Find every subscription quietly charging you and cancel the ones you do not use, in one sitting.",
+      "chapters": [
+        ["Finding every subscription", 4],
+        ["App store subscriptions", 10],
+        ["Streaming and memberships", 18],
+        ["Free trials that turn paid", 26],
+        ["Cancelling, step by step", 34],
+        ["A monthly five-minute check", 42]
+      ],
+      "sample": {
+        "chapter": 1,
+        "heading": "Finding every subscription",
+        "body": [
+          "Subscriptions hide in three places: your bank statement, your phone's app store and your email. Open last month's statement and circle every amount that repeats. That is your starting list.",
+          "Most people find one or two they forgot. Write each one down with its price and the day it is charged. The cancelling comes later, and it is quicker than you think."
+        ]
+      }
+    },
+    {
+      "slug": "banking-on-your-phone",
+      "bay": 12,
+      "area": "money-online",
+      "title": "Banking on Your Phone",
+      "short": "Banking",
+      "summary": "Set up your bank's app, check balances, pay bills and send money, with the safety settings switched on.",
+      "chapters": [
+        ["Getting the right app", 4],
+        ["Logging in safely", 10],
+        ["Balances and statements", 18],
+        ["Paying bills and people", 26],
+        ["Alerts that protect you", 34],
+        ["If your phone is lost", 42]
+      ],
+      "sample": {
+        "chapter": 1,
+        "heading": "Getting the right app",
+        "body": [
+          "Only download your bank's app from the link on your bank's own website, or from the app store with the bank's exact name as the maker. Copycat apps exist, and they look almost the same.",
+          "Before you install it, check the maker's name under the app's title. If it is not your bank, close the page. Chapter 2 walks through the first log-in."
+        ]
+      }
+    }
+  ]
+}
