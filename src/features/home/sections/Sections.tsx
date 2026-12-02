@@ -1,7 +1,7 @@
 import { Board, BoardIntro } from '@/features/board/Board';
 import { Pinout } from '@/features/board/Pinout';
 import { FivePackPanel } from '@/features/five-pack/FivePackPanel';
-import deskImg from '@/assets/photos/desk-notebook-laptop.jpg';
+import keyboardImg from '@/assets/photos/hands-keyboard-mouse.jpg';
 import handsLaptopImg from '@/assets/photos/older-hands-laptop.jpg';
 import readingImg from '@/assets/photos/reading-e-reader.jpg';
 import { areas, getTitle, samplePdf } from '@/shared/catalog';
@@ -253,7 +253,7 @@ export function Faq() {
             {home.faq.all}
           </Link>
           <img
-            src={deskImg}
+            src={keyboardImg}
             alt={photoAlt.faq}
             width={1024}
             height={683}

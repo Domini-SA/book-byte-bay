@@ -474,7 +474,7 @@ export const legal: Record<string, LegalDoc> = {
 export const photoAlt = {
   sample: 'Someone curled up in an armchair, reading a book on an e-reader',
   forWho: 'Older hands typing on a laptop keyboard',
-  faq: 'Hands writing in a notebook beside a laptop and a cup of coffee',
+  faq: 'Two hands typing on a white keyboard next to a wireless mouse on a bright desk',
   areas: {
     'getting-started': 'Hands holding a smartphone and tapping an app on the home screen',
     safety: 'Two brass padlocks locked onto a blue metal fence',
