@@ -2,6 +2,7 @@ import { Board } from '@/features/board/Board';
 import { areas, getArea, titlesIn } from '@/shared/catalog';
 import { catalogPage } from '@/shared/content';
 import { ButtonLink, cn, container, Eyebrow } from '@/shared/design-system';
+import { areaPhoto } from '@/shared/photos';
 import { Link, useLocation } from '@/shared/router';
 import { StickyBuyBar } from '@/shell/StickyBuyBar';
 
@@ -15,6 +16,7 @@ export function CatalogPage() {
   const active = slug ? getArea(slug) : undefined;
   const shown = active ? [active] : areas;
   const count = shown.reduce((n, a) => n + titlesIn(a.slug).length, 0);
+  const photo = active ? areaPhoto(active.slug) : undefined;
   const chip =
     'inline-flex min-h-11 items-center border border-line-on-bg/60 px-4 text-body-s font-medium transition-colors duration-(--motion-duration-fast) hover:border-text-on-bg aria-[current=true]:border-primary aria-[current=true]:bg-primary aria-[current=true]:text-on-primary';
 
@@ -46,7 +48,22 @@ export function CatalogPage() {
             {catalogPage.showing(count)}
           </p>
 
-          {active && <p className="mt-6 max-w-[40rem] text-body-m">{active.blurb}</p>}
+          {active && (
+            <div className="mt-6 grid gap-6 md:grid-cols-[minmax(0,40rem)_16rem] md:items-center md:gap-10">
+              <p className="max-w-[40rem] text-body-m">{active.blurb}</p>
+              {photo && (
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={photo.width}
+                  height={photo.height}
+                  loading="lazy"
+                  decoding="async"
+                  className={cn('aspect-[3/2] w-full max-w-[20rem] rounded-sm object-cover', photo.position)}
+                />
+              )}
+            </div>
+          )}
 
           {count ? (
             <Board key={active?.slug ?? 'all'} areas={shown} traces={!active} />

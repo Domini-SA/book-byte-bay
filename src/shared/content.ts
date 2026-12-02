@@ -469,3 +469,16 @@ export const legal: Record<string, LegalDoc> = {
     ],
   },
 };
+
+/** Texto alternativo das fotos (src/assets/photos, créditos em CREDITS.md). */
+export const photoAlt = {
+  sample: 'Someone curled up in an armchair, reading a book on an e-reader',
+  forWho: 'Older hands typing on a laptop keyboard',
+  faq: 'Hands writing in a notebook beside a laptop and a cup of coffee',
+  areas: {
+    'getting-started': 'Hands holding a smartphone and tapping an app on the home screen',
+    safety: 'Two brass padlocks locked onto a blue metal fence',
+    cloud: 'An open family photo album full of old black-and-white prints',
+    'money-online': 'Bank and credit cards tucked into a leather wallet',
+  } as Record<string, string>,
+};

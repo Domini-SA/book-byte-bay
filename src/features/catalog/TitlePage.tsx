@@ -18,6 +18,7 @@ import {
   Socket,
 } from '@/shared/design-system';
 import { cascade, cascadeItem } from '@/shared/motion/tokens';
+import { areaPhoto } from '@/shared/photos';
 import { Link, navigate } from '@/shared/router';
 import { StickyBuyBar } from '@/shell/StickyBuyBar';
 
@@ -31,6 +32,7 @@ export function TitlePage({ slug }: { slug: string }) {
   const inCart = items.includes(t.slug);
   const area = areaOf(t);
   const others = titlesIn(t.area).filter((o) => o.slug !== t.slug);
+  const photo = areaPhoto(t.area);
 
   return (
     <>
@@ -166,6 +168,17 @@ export function TitlePage({ slug }: { slug: string }) {
                   </div>
                 ))}
               </dl>
+              {photo && (
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={photo.width}
+                  height={photo.height}
+                  loading="lazy"
+                  decoding="async"
+                  className={cn('mt-10 aspect-[3/2] w-full rounded-sm object-cover', photo.position)}
+                />
+              )}
             </Reveal>
           </div>
         </section>

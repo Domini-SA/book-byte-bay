@@ -1,8 +1,11 @@
 import { Board, BoardIntro } from '@/features/board/Board';
 import { Pinout } from '@/features/board/Pinout';
 import { FivePackPanel } from '@/features/five-pack/FivePackPanel';
+import deskImg from '@/assets/photos/desk-notebook-laptop.jpg';
+import handsLaptopImg from '@/assets/photos/older-hands-laptop.jpg';
+import readingImg from '@/assets/photos/reading-e-reader.jpg';
 import { areas, getTitle, samplePdf } from '@/shared/catalog';
-import { CONTACT, faqs, home } from '@/shared/content';
+import { CONTACT, faqs, home, photoAlt } from '@/shared/content';
 import {
   ButtonLink,
   cn,
@@ -78,6 +81,15 @@ export function Sample() {
             {s.cta}
           </ButtonLink>
           <p className="mt-4 note text-text-soft-on-bg">{s.meta}</p>
+          <img
+            src={readingImg}
+            alt={photoAlt.sample}
+            width={1024}
+            height={683}
+            loading="lazy"
+            decoding="async"
+            className="mt-10 aspect-[3/2] w-full max-w-[32rem] rounded-sm object-cover object-[60%_50%]"
+          />
         </Reveal>
 
         <Reveal i={1} className="relative pb-6">
@@ -124,24 +136,37 @@ export function ForWho() {
         <Eyebrow>
           <span id="forwho-title">{f.eyebrow}</span>
         </Eyebrow>
-        <div className="relative mt-8 max-w-[62rem] pl-10 md:pl-14">
-          <TraceLine dir="y" className="top-3 left-[0.6875rem] h-[calc(100%-2.75rem)]" />
-          <Reveal className="relative">
-            <span aria-hidden className="absolute top-2 -left-10 size-6 rounded-full bg-led-on md:-left-14" />
-            <p className="slab text-h3">
-              <span className="sr-only">{f.yesA11y}: </span>
-              {f.yes}
-            </p>
-          </Reveal>
-          <Reveal i={1} className="relative mt-14 md:mt-20">
-            <span
-              aria-hidden
-              className="absolute top-1 -left-10 size-6 rounded-full border-2 border-led-on bg-bg md:-left-14"
+        <div className="mt-8 grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] lg:items-center lg:gap-16">
+          <div className="relative max-w-[62rem] pl-10 md:pl-14">
+            <TraceLine dir="y" className="top-3 left-[0.6875rem] h-[calc(100%-2.75rem)]" />
+            <Reveal className="relative">
+              <span aria-hidden className="absolute top-2 -left-10 size-6 rounded-full bg-led-on md:-left-14" />
+              <p className="slab text-h3">
+                <span className="sr-only">{f.yesA11y}: </span>
+                {f.yes}
+              </p>
+            </Reveal>
+            <Reveal i={1} className="relative mt-14 md:mt-20">
+              <span
+                aria-hidden
+                className="absolute top-1 -left-10 size-6 rounded-full border-2 border-led-on bg-bg md:-left-14"
+              />
+              <p className="max-w-[48rem] text-body-l text-text-soft-on-bg">
+                <span className="sr-only">{f.noA11y}: </span>
+                {f.no}
+              </p>
+            </Reveal>
+          </div>
+          <Reveal i={2}>
+            <img
+              src={handsLaptopImg}
+              alt={photoAlt.forWho}
+              width={1024}
+              height={683}
+              loading="lazy"
+              decoding="async"
+              className="aspect-[4/3] w-full max-w-[32rem] rounded-sm object-cover object-[45%_50%] lg:max-w-none"
             />
-            <p className="max-w-[48rem] text-body-l text-text-soft-on-bg">
-              <span className="sr-only">{f.noA11y}: </span>
-              {f.no}
-            </p>
           </Reveal>
         </div>
       </div>
@@ -227,6 +252,15 @@ export function Faq() {
           <Link href="/faq" className="mt-4 inline-flex min-h-11 items-center font-medium underline underline-offset-4">
             {home.faq.all}
           </Link>
+          <img
+            src={deskImg}
+            alt={photoAlt.faq}
+            width={1024}
+            height={683}
+            loading="lazy"
+            decoding="async"
+            className="mt-10 hidden aspect-[4/3] w-full max-w-[26rem] rounded-sm object-cover md:block"
+          />
         </Reveal>
         <Reveal i={1}>
           <FaqList items={faqs} />
